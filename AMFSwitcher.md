@@ -16,7 +16,7 @@ AMF do this work with the AMFSwitcher  module, a lot of company use this module 
 
 **Prerequisite**
 
-[[AMF51DegreesFilter]],[[AMF51DegreesFilter|AMF51DegreesFilterMemcached]], [[AMFDetectRightFilter]],[[AMFDetectRightFilter|AMFDetectRightFilterMemcached]],[[AMFWURFLFilter]] and [[AMFWURFLFilter|AMFWURFLFilterMemcached]] must be configured and loaded.
+[[AMF51DegreesFilter]], [[AMF51DegreesFilter|AMF51DegreesFilterMemcached]], [[AMFDetectRightFilter]], [[AMFDetectRightFilter|AMFDetectRightFilterMemcached]], [[AMFWURFLFilter]] and [[AMFWURFLFilter|AMFWURFLFilterMemcached]] must be configured and loaded.
 
 **Scenario |: Redirect to other site**
 
