@@ -6,7 +6,7 @@ PerlSetEnv AMFMobileHome /home/AMF
 PerlTransHandler +Apache2::AMFLiteDetectionFilter
 </pre>
 
-**[[AMFDetectRightFilter|DetectRight as Device Repository]]**
+**[[DetectRight as Device Repository|AMFDetectRightFilter]]**
 <pre style="display: inline-block;">
 PerlSetEnv AMFMobileHome /home/AMF
 PerlSetEnv CacheDirectoryStore /tmp
