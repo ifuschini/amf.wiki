@@ -10,7 +10,7 @@ from: http://news.netcraft.com
 
 This is the philosofy of the AMF project, the AMF is a perl module of Apache that use mod_perl2 API
 
-[[File:AMFSuite.jpg|center]]
+![](http://wiki.apachemobilefilter.org/index.php/File:AMFSuite.jpg)
 
 **mod_perl**
 
