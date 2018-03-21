@@ -1,0 +1,9 @@
+* http://www.detectright.com
+* http://wurfl.sourceforge.net
+* http://www.scentiamobile.com
+* http://perl.apache.org
+* http://modules.apache.org
+* http://cpan.org
+* http://memcached.org
+* http://www.w3.org/TR/ct-guidelines/
+* http://www.andymoore.info/wap-ip-to-carrier-detection/
