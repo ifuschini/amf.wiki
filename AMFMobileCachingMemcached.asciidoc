@@ -21,7 +21,7 @@ CapabilityList xhtml_table_support, is_wireless_device, etc...... #default is al
 
 PerlTransHandler +Apache2::AMFWURFLFilterMemcached
 
-\<Directory /portal/\*\>
+<Directory /portal/*>++
 SetHandler modperl
 PerlOutputFilterHandler Apache2::AMFMobileCacheMemcached
 Allow from all
