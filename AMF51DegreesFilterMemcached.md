@@ -1,4 +1,4 @@
-==Overview==
+**Overview**
 
 The AMFDetectRightFilter and AMFDetectRightFilterMemcached are the modules of the suite they have the job to detect the device take the information from DetectRight (http://www.detectright.com) and pass the capabilities to the other AMF modules and as environment variables. The different between the first (AMFDetectRightFIlter) and the second (AMFDetectRightFilterMemcached) is the cache system.
 
@@ -8,7 +8,7 @@ Both modules does this two steps:
 *load data from DetectRightAMF.xml
 *and waiting for a useragent
 
-==AMFDetectRightFilter==
+**AMFDetectRightFilter**
 
 The first step is to define the AMFMobileHome this is important for AMF because in this directory the AMF store the DetectRight.xml and the patch file (the patch file is an xml where are store the PC browser). The patch file is recommended to use.
 
@@ -19,7 +19,7 @@ PerlSetEnv AMFMobileHome /home/AMF
 
 where AMFMobileHome must be writeable. In the AMFMobileHome directory must be store the DetectRight.xml .
 
-==Settings for production environment==
+**Settings for production environment**
 
 DetectRight for each mobile devices has more the 400 capabilities and normally for each mobile project don’t need all of them, so is suggested on the live web server to specify which capability you want to manage, the directive CapabilityList (default is set all):
 <pre style="display: inline-block;">
@@ -33,7 +33,7 @@ To increase performance on DeviceDetection is suggested to use the directive AMF
 PerlSetEnv AMFProductionMode true
 </pre>
 
-==Pass User Agent on query string==
+**Pass User Agent on query string**
 
 This directive must be setted if you want to pass the user agent in query string, the syntax is to set RestMode (default is false):
 <pre style="display: inline-block;">
@@ -49,7 +49,7 @@ for example:
 
 http://www.apachemobilefilter.org/searchEngine.php?amf=Nokia3650
 
-==Virtual Host==
+**Virtual Host**
 If you have multiple virtual hosts and you need different configuration of AMF for each host remember to set this configuration in httpd.conf:
 <pre style="display: inline-block;">
 PerlOptions +Parent 
@@ -97,14 +97,14 @@ PerlOptions +Parent
 </VirtualHost>
 </pre>
 
-==Choose the cache system==
+**Choose the cache system**
 
 AMF has two advanced cash system based on:
 
 * FileSystem
 * [http://www.memcached.org- Memcached]
 
-'''File System'''
+**File System**
 
 [[File:AMFDetectRightFilter.jpg|400px|center]]
 
@@ -118,7 +118,7 @@ PerlTransHandler +Apache2::AMFDetectRightFilter
 
 The last directive load the module.
 
-'''Memcached'''
+**Memcached**
 
 For memcached it’s need to configure ServerMemCached  the syntax is:
 
@@ -135,13 +135,13 @@ The last directive load the module.
 
 [[File:AMFDetectRightFIlterMemcached.jpg|center|600px]]
 
-==How can I retrieve the values of the capabilities of DetectRight ?==
+**How can I retrieve the values of the capabilities of DetectRight ?**
 
 Retrieve the DetectRight capabilities value is very simple, all the informations are setting into the Apache Environment as AMF_<uppercase DetectRight capabilities name> for example:
 
 To read the DetectRight capabilities max_image_height you must read the environment value AMF_MAX_IMAGE_HEIGHT.
  
-'''How to read environment in PHP ?'''[[File:php.jpg]]
+**How to read environment in PHP ?**[[File:php.jpg]]
 
 The php code is:
 
@@ -153,7 +153,7 @@ a test page in php is downloadable:
 http://mobilefilter.cvs.sourceforge.net/viewvc/mobilefilter/ApacheMobileFilter/test_page/php/php_test.php?view=markup 
 
 
-'''How to read the value in JSP (for Tomcat)?'''  [[File:Tomcat.jpg]]
+**How to read the value in JSP (for Tomcat)?**  [[File:Tomcat.jpg]]
 
 Before in the httpd.conf file where you have to configure  mod_jk you muse add this:
 
@@ -167,7 +167,7 @@ The Java code is:
 request.getAttribute("AMF_MAX_IMAGE_HEIGHT")
 </pre>
 
-'''How to read the value in PERL?''' [[File:Cpan2.png]]
+**How to read the value in PERL?** [[File:Cpan2.png]]
 
 <pre style="display: inline-block;">
 print $ENV('AMF_MAX_IMAGE_HEIGHT');
