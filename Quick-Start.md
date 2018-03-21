@@ -13,17 +13,3 @@ PerlSetEnv CacheDirectoryStore /tmp
 PerlTransHandler +Apache2::AMFDetectRightFilter
 </pre>
 
-**[[AMFWURFLFilter|WURFL as Device Repository]]**
-<pre style="display: inline-block;">
-PerlSetEnv AMFMobileHome /home/AMF
-PerlSetEnv WURFLNetDownload true
-PerlSetEnv DownloadWurflURL http://downloads.sourceforge.net/wurfl/wurfl-latest.zip
-PerlSetEnv CacheDirectoryStore /tmp
-PerlTransHandler +Apache2::AMFWURFLFilter
-</pre>
-
-**Setup on Line**
-
-use the on line configuration tool:
-
-http://www.apachemobilefilter.org/setuponline/
