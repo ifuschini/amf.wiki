@@ -9,7 +9,9 @@ just put in the main configuration of Apache this command:
 <pre style="display: inline-block;">
 PerlOptions +Parent
 </pre>
+
 ----
+
 **Which platforms AMF supported ?**
 
 In the theory all platform support Apache and Mod_Perl but if you want have more informations go to CPAN test report
@@ -17,6 +19,7 @@ In the theory all platform support Apache and Mod_Perl but if you want have more
 **Which Device Repository AMF supported ?**
 
 AMF in this moment supports WURFL and from V3.40 supports DetectRight, if you don't need to have a DeviceRepository you can try LiteDetectionFilter
+
 ----
 If someone is using an iPad or some other type of tablet, they should be able to view the normal version of the site since they have a larger screen than actual mobile devices do.  AMFSwitcher can do this ?
 
