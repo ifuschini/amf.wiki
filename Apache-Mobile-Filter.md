@@ -1,4 +1,3 @@
-== '''Apache Mobile Filter''' ==
 AMF is a suite of instruments created by [http://www.idelfuschini.it/ Idel Fuschini], that allow access to a [[MobileWorld#Device_Repository|Device Repository]] (such as [http://51degrees.mobi 51Degrees], [http://www.scientiamobile.com WURFL], [http://www.detectright.com DetectRight] or others) directly from Apache: now you can detect devices no matter what language your website uses.
 
 The module detects the mobile device and passes the WURFL capabilities on to the other web application as environment variables. It can also be used to resize images on the fly to adapt to the screen size of the mobile device.
@@ -9,20 +8,22 @@ The AMF is included in the Apache Modules Registry (https://modules.apache.org/m
 
 From november 2012 is started a new project for develops Apache module C, the fastest way to detect mobile devices.
 
-==Last AMF+ version==
+**Last AMF+ version**
+
 The last official version of AMF+ is v1.3.2.2 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
 
 Here is place the [[CHANGEPLUS | CHANGE]] file
 
-==Last AMF version==
+**Last AMF version**
+
 The last official version of AMF is 4.20 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
 
 Here is place the [[CHANGE]] file
 
-==Official site==
+**Official site**
 The official site of AMF is: http://www.apachemobilefilter.org
 
-==AMF is a suite==
+**AMF is a suite**
 The AMF suite is composed of this modules: 
 
 * [[AMFLiteDetectionFilter]]
@@ -40,7 +41,7 @@ The AMF suite is composed of this modules:
 * [[AMFMobileCaching|AMFMobileCachingMemcached]]
 * [[AMFDeviceMonitor]]
 
-==The AMF goals==
+**The AMF goals**
 
 
 * help developer to detect easily any type of device
