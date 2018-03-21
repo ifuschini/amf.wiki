@@ -4,8 +4,6 @@ The module detects the mobile device and passes the WURFL capabilities on to the
 
 Another use of AMF is to use it as a switcher to identify mobile devices, and are directed to their websites on the most appropriate.
 
-The AMF is included in the Apache Modules Registry (https://modules.apache.org/modules.lua?id=44)
-
 From november 2012 is started a new project for develops Apache module C, the fastest way to detect mobile devices.
 
 **Last AMF+ version**
