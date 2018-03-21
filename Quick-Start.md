@@ -1,6 +1,6 @@
 If you want to test AMF quickly just add this few rows on httpd.conf file on your Apache Web Server:
 
-**[[AMFLiteDetectionFilter|Lite Detection]]**
+**[[Lite Detection|AMFLiteDetectionFilter]]**
 <pre style="display: inline-block;">
 PerlSetEnv AMFMobileHome /home/AMF
 PerlTransHandler +Apache2::AMFLiteDetectionFilter
