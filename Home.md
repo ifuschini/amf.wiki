@@ -37,7 +37,6 @@ The AMF suite is composed of this modules:
 * [[AMFSwitcher|AMFSwitcher]]
 * [[AMFWebService]]
 * [[AMFTrace|AMFTrace]]
-* [[AMFCarrierDetection]]
 * [[AMFMobileCaching|AMFMobileCachingMemcached]]
 * [[AMFDeviceMonitor]]
 
