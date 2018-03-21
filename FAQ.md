@@ -11,10 +11,10 @@ PerlOptions +Parent
 </pre>
 
 ----
-
 **Which platforms AMF supported ?**
 
 In the theory all platform support Apache and Mod_Perl but if you want have more informations go to CPAN test report
+
 ----
 **Which Device Repository AMF supported ?**
 
