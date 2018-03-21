@@ -1,8 +1,8 @@
 The are many way to have support for this project:
 
-** On Line Support**
+**On Line Support**
 
-For business support send an email info@double77.com 
+For business support send an email to info@double77.com 
 
 **Newsgroup**
 
