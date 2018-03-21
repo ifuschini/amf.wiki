@@ -2,6 +2,7 @@
 
 In this moment AMF supports DetectRight and WURFL device repository.
 
+----
 **How the single virtual host of Apache can see the AMF environment variable in httpd.conf ?**
 
 just put in the main configuration of Apache this command: 
