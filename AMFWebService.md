@@ -6,7 +6,7 @@ This module is for third party software the output could be json or xml
 
 **Pre-requisit**
 
-[[AMFDetectRightFilter]],[[AMFDetectRightFilter|AMFDetectRightFilterMemcached]], [[AMFWURFLFilter]] or [[AMFWURFLFilter|AMFWURFLFilterMemcached]] must be configured and loaded. And the parmeter RestMode must be true.
+[[AMFDetectRightFilter]], [[AMFDetectRightFilter with memcached|AMFDetectRightFilterMemcached]], [[AMFWURFLFilter]] or [[AMFWURFLFilter with memcached|AMFWURFLFilterMemcached]] must be configured and loaded. And the parmeter RestMode must be true.
 
 **Configuration**
 
