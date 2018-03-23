@@ -9,7 +9,7 @@ PerlSetEnv AMFCheckVersion true
 
 **Modules:**
 
-[[AMF51DegreesFilter]], [[AMF51DegreesFilter(memcached)|AMF51DegreesMemcached]],[[AMFDetectRightFilter]], [[AMFDetectRighMemcached|AMFDetectRightFilter(memcached)]], [[AMFWURFLFilter]], [[AMFWURFLFilterMemcached|AMFWURFLFilter(memcached)]] the default is false
+[[AMF51DegreesFilter]], [[AMF51DegreesFilter with memcached|AMF51DegreesFilterMemcached]],[[AMFDetectRightFilter]],  [[AMFDetectRightFilter with memcached|AMFDetectRightFilterMemcached]] [[AMFWURFLFilter]], [[AMFWURFLFilter with memcached|AMFWURFLFilterMemcached]] the default is false
 
 [[AMFLiteDetectionFilter]] the default is true
 
