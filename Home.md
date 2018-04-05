@@ -10,7 +10,7 @@ From november 2012 is started a new project for develops Apache module C, the fa
 
 **Last AMF version**
 
-The last official version of AMF is 4.20 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
+The last official version of AMF is 4.33 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
 
 Here is place the [[CHANGE|https://github.com/ifuschini/amf/blob/master/CHANGE]] file
 
