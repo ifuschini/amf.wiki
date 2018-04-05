@@ -1,6 +1,6 @@
 **Apache Mobile Filter**
 
-AMF is a suite of instruments created by [http://www.idelfuschini.it/ Idel Fuschini], that allow access to a [[MobileWorld#Device_Repository|Device Repository]] (such as [http://51degrees.mobi 51Degrees], [http://www.scientiamobile.com WURFL], [http://www.detectright.com DetectRight] or others) directly from Apache: now you can detect devices no matter what language your website uses.
+AMF is a suite of instruments created by [http://www.idelfuschini.it/ Idel Fuschini], that allow access to a Device Repository (such as [http://51degrees.mobi 51Degrees], [http://www.scientiamobile.com WURFL], [http://www.detectright.com DetectRight] or others) directly from Apache: now you can detect devices no matter what language your website uses.
 
 The module detects the mobile device and passes the WURFL capabilities on to the other web application as environment variables. It can also be used to resize images on the fly to adapt to the screen size of the mobile device.
 
