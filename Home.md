@@ -8,17 +8,11 @@ Another use of AMF is to use it as a switcher to identify mobile devices, and ar
 
 From november 2012 is started a new project for develops Apache module C, the fastest way to detect mobile devices.
 
-**Last AMF+ version**
-
-The last official version of AMF+ is v1.3.2.2 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
-
-Here is place the [[CHANGEPLUS | CHANGE]] file
-
 **Last AMF version**
 
 The last official version of AMF is 4.20 the [http://www.apachemobilefilter.org/download/ download] version are available at the usual places.
 
-Here is place the [[CHANGE]] file
+Here is place the [[CHANGE|https://github.com/ifuschini/amf/blob/master/CHANGE]] file
 
 **Official site**
 The official site of AMF is: http://www.apachemobilefilter.org
